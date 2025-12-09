@@ -1,0 +1,101 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-name {
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+/* Estilos para el listado de index.html */
+#posts-list {
+    list-style: none;
+    padding: 0;
+}
+
+    #posts-list li {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    #posts-list a {
+        text-decoration: none;
+        color: #0056b3;
+        font-weight: 500;
+        display: block;
+        font-size: 1.1em;
+    }
+
+/* Estilos para paginación */
+#pagination-controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+    #pagination-controls button {
+        padding: 8px 12px;
+        margin: 3px;
+        cursor: pointer;
+        background-color: #f8f9fa;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+        #pagination-controls button.active {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            border-color: #007bff;
+        }
+
+/* Estilos para Detalle y Comentarios */
+.post-body {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-left: 4px solid #007bff;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.button-link {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.comment {
+    margin: 15px 0;
+    padding: 10px;
+}
+
+.comment-email {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.comment-body {
+    font-style: italic;
+    color: #333;
+    padding-left: 20px;
+}
